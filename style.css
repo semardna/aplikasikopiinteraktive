@@ -1,0 +1,5 @@
+
+body { margin:0; font-family: Georgia, serif; background: #efe6da; display:flex; align-items:center; justify-content:center; height:100vh; }
+#container { box-shadow: 0 8px 30px rgba(0,0,0,0.2); border-radius:8px; overflow:hidden; }
+#note { text-align:center; font-size:13px; color:#5a3e2b; padding:6px 12px; background: linear-gradient(90deg,#fbf7f3,#f0e6da); }
+canvas { display:block; background: url('media/pattern-bg.jpg'); background-size: cover; }
